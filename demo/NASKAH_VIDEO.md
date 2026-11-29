@@ -1,6 +1,6 @@
 # Naskah narasi video demo — Paradoks Mesuji
 
-Total durasi: **3:16** (13 adegan). Video tanpa suara: `demo/video-demo-tanpa-suara.mp4`.
+Total durasi: **3:53** (13 adegan). Video tanpa suara: `demo/video-demo-tanpa-suara.mp4`.
 
 ## Cara merekam
 
@@ -15,7 +15,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 ## Naskah per adegan
 
-### 1. Pembuka — 0:00 s.d. 0:14 (14 detik)
+### 1. Pembuka — 0:00 s.d. 0:18 (18 detik)
 
 **Di layar:** Paradoks Mesuji · Tim KomitPNL, Politeknik Negeri Lhokseumawe
 
@@ -23,7 +23,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>26 kata · sekitar 11 detik bila dibaca santai</sub>
 
-### 2. Masalah — 0:14 s.d. 0:31 (17 detik)
+### 2. Masalah — 0:18 s.d. 0:38 (20 detik)
 
 **Di layar:** Kemiskinan Mesuji terendah (5,92%), tetapi lama sekolahnya juga terendah
 
@@ -31,7 +31,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>32 kata · sekitar 13 detik bila dibaca santai</sub>
 
-### 3. Peta lama sekolah — 0:31 s.d. 0:48 (17 detik)
+### 3. Peta lama sekolah — 0:38 s.d. 0:59 (21 detik)
 
 **Di layar:** RLS 2025: Mesuji 7,30 tahun vs Kota Metro 11,19 tahun
 
@@ -39,7 +39,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>38 kata · sekitar 16 detik bila dibaca santai</sub>
 
-### 4. Filter indikator — 0:48 s.d. 1:03 (15 detik)
+### 4. Filter indikator — 0:59 s.d. 1:16 (17 detik)
 
 **Di layar:** Filter: ganti indikator ke Harapan Lama Sekolah (HLS)
 
@@ -47,7 +47,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>29 kata · sekitar 12 detik bila dibaca santai</sub>
 
-### 5. Ketimpangan — 1:03 s.d. 1:15 (12 detik)
+### 5. Ketimpangan — 1:16 s.d. 1:31 (15 detik)
 
 **Di layar:** Kesenjangan HLS antarwilayah hampir tidak bergerak sejak 2020
 
@@ -55,7 +55,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>18 kata · sekitar 8 detik bila dibaca santai</sub>
 
-### 6. Kemiskinan vs HLS — 1:15 s.d. 1:30 (15 detik)
+### 6. Kemiskinan vs HLS — 1:31 s.d. 1:50 (19 detik)
 
 **Di layar:** Kemiskinan vs HLS: ρ = 0,04 (tidak signifikan)
 
@@ -63,7 +63,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>29 kata · sekitar 12 detik bila dibaca santai</sub>
 
-### 7. Kepadatan vs HLS — 1:30 s.d. 1:44 (14 detik)
+### 7. Kepadatan vs HLS — 1:50 s.d. 2:06 (16 detik)
 
 **Di layar:** Kepadatan penduduk vs HLS: ρ = 0,85
 
@@ -71,7 +71,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>25 kata · sekitar 10 detik bila dibaca santai</sub>
 
-### 8. Matriks korelasi — 1:44 s.d. 2:04 (20 detik)
+### 8. Matriks korelasi — 2:06 s.d. 2:30 (24 detik)
 
 **Di layar:** Yang berkaitan: sekolah per 100 km² (ρ = 0,89), bukan sekolah per penduduk (ρ = 0,11)
 
@@ -79,7 +79,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>42 kata · sekitar 18 detik bila dibaca santai</sub>
 
-### 9. Tipologi — 2:04 s.d. 2:21 (17 detik)
+### 9. Tipologi — 2:30 s.d. 2:49 (19 detik)
 
 **Di layar:** 3 tipe daerah · Mesuji, Way Kanan, Tulang Bawang, Tulang Bawang Barat selalu sekelompok
 
@@ -87,7 +87,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>34 kata · sekitar 14 detik bila dibaca santai</sub>
 
-### 10. Pilih kabupaten — 2:21 s.d. 2:32 (11 detik)
+### 10. Pilih kabupaten — 2:49 s.d. 3:00 (11 detik)
 
 **Di layar:** Filter: pilih kabupaten untuk melihat tipe dan peringkatnya
 
@@ -95,7 +95,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>14 kata · sekitar 6 detik bila dibaca santai</sub>
 
-### 11. Rekomendasi — 2:32 s.d. 2:54 (22 detik)
+### 11. Rekomendasi — 3:00 s.d. 3:28 (28 detik)
 
 **Di layar:** Rekomendasi berbeda per tipe, lengkap dengan pihak penerima dan insight dasarnya
 
@@ -103,7 +103,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>46 kata · sekitar 19 detik bila dibaca santai</sub>
 
-### 12. Tentang Data — 2:54 s.d. 3:06 (12 detik)
+### 12. Tentang Data — 3:28 s.d. 3:41 (13 detik)
 
 **Di layar:** Sumber BPS, metode, keterbatasan, dan pernyataan penggunaan AI
 
@@ -111,7 +111,7 @@ Angka dibaca seperti tertulis (mis. "tujuh koma tiga nol"). Semua angka sesuai d
 
 <sub>20 kata · sekitar 8 detik bila dibaca santai</sub>
 
-### 13. Penutup — 3:06 s.d. 3:16 (10 detik)
+### 13. Penutup — 3:41 s.d. 3:53 (12 detik)
 
 **Di layar:** Kemiskinan rendah ≠ pendidikan baik · yang perlu diperhatikan: jarak ke sekolah
 

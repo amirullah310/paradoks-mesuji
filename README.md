@@ -3,11 +3,12 @@
 Dashboard ketimpangan pendidikan 15 kabupaten/kota di Provinsi Lampung untuk **AI & Coding Dashboard Challenge 2026** (Festival & Expo Sains Data Nasional, UIN Raden Intan Lampung), subtema **Pendidikan**.
 
 **Tim KomitPNL** · Politeknik Negeri Lhokseumawe
+Anggota: Amirullah (ketua), Imam Nawawi, Ibra Khalid Londang · Dosen pembimbing: Erika Fahmi Br. Ginting, M.Kom.
 
 **Inti cerita:** Kabupaten Mesuji punya persentase penduduk miskin terendah di Lampung, tetapi rata-rata lama sekolah (RLS), harapan lama sekolah (HLS), dan IPM-nya juga terendah. Dashboard ini menguji mengapa kemiskinan rendah tidak otomatis berarti pendidikan baik, lalu mengelompokkan 15 kab/kota ke tiga tipe daerah dengan rekomendasi yang berbeda.
 
 - Situs: https://amirullah310.github.io/paradoks-mesuji/
-- Video demo: _(isi tautan)_
+- Video demo: https://drive.google.com/file/d/1S8G3CQnvI3Wl9rALPnbgM8_SYhYRify_/view?usp=sharing
 
 ## Struktur
 

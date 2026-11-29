@@ -47,7 +47,8 @@ export default function TentangPage() {
         <span className="font-medium text-foreground">AI &amp; Coding Dashboard Challenge 2026</span>{" "}
         (Festival &amp; Expo Sains Data Nasional, UIN Raden Intan Lampung), subtema{" "}
         <span className="font-medium text-foreground">Pendidikan</span>, oleh tim{" "}
-        <span className="font-medium text-foreground">KomitPNL</span> dari Politeknik Negeri Lhokseumawe.
+        <span className="font-medium text-foreground">KomitPNL</span> dari Politeknik Negeri Lhokseumawe
+        (Amirullah sebagai ketua, Imam Nawawi, dan Ibra Khalid Londang).
       </p>
 
       <Section title="Dataset">

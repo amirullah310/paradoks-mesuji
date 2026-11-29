@@ -12,7 +12,7 @@
 export const SCENES = [
   {
     judul: "Pembuka",
-    durasi: 14,
+    durasi: 18,
     caption: "Paradoks Mesuji · Tim KomitPNL, Politeknik Negeri Lhokseumawe",
     narasi:
       "Halo, kami tim KomitPNL dari Politeknik Negeri Lhokseumawe. Ini dashboard Paradoks Mesuji, untuk subtema Pendidikan. " +
@@ -24,7 +24,7 @@ export const SCENES = [
   },
   {
     judul: "Masalah",
-    durasi: 17,
+    durasi: 20,
     caption: "Kemiskinan Mesuji terendah (5,92%), tetapi lama sekolahnya juga terendah",
     narasi:
       "Masalahnya begini: Mesuji punya persentase penduduk miskin paling rendah di Lampung, lima koma sembilan dua persen. " +
@@ -36,7 +36,7 @@ export const SCENES = [
   },
   {
     judul: "Peta lama sekolah",
-    durasi: 17,
+    durasi: 21,
     caption: "RLS 2025: Mesuji 7,30 tahun vs Kota Metro 11,19 tahun",
     narasi:
       "Di peta ini, warna makin gelap berarti rata-rata lama sekolah makin tinggi. Tahun 2025, penduduk dewasa Mesuji " +
@@ -51,7 +51,7 @@ export const SCENES = [
   },
   {
     judul: "Filter indikator",
-    durasi: 15,
+    durasi: 17,
     caption: "Filter: ganti indikator ke Harapan Lama Sekolah (HLS)",
     narasi:
       "Indikator dan tahun bisa diganti lewat filter di atas. Untuk harapan lama sekolah anak-anak, Mesuji juga terendah, " +
@@ -67,7 +67,7 @@ export const SCENES = [
   },
   {
     judul: "Ketimpangan",
-    durasi: 12,
+    durasi: 15,
     caption: "Kesenjangan HLS antarwilayah hampir tidak bergerak sejak 2020",
     narasi:
       "Kesenjangan lama sekolah orang dewasa memang menyempit, tapi kesenjangan harapan lama sekolah anak " +
@@ -79,7 +79,7 @@ export const SCENES = [
   },
   {
     judul: "Kemiskinan vs HLS",
-    durasi: 15,
+    durasi: 19,
     caption: "Kemiskinan vs HLS: ρ = 0,04 (tidak signifikan)",
     narasi:
       "Di halaman kedua, kami menguji apakah kemiskinan menjelaskan hal ini. Ternyata tidak. Korelasi Spearman antara " +
@@ -93,7 +93,7 @@ export const SCENES = [
   },
   {
     judul: "Kepadatan vs HLS",
-    durasi: 14,
+    durasi: 16,
     caption: "Kepadatan penduduk vs HLS: ρ = 0,85",
     narasi:
       "Begitu sumbu X diganti ke kepadatan penduduk, polanya jelas: korelasinya nol koma delapan lima. " +
@@ -107,7 +107,7 @@ export const SCENES = [
   },
   {
     judul: "Matriks korelasi",
-    durasi: 20,
+    durasi: 24,
     caption: "Yang berkaitan: sekolah per 100 km² (ρ = 0,89), bukan sekolah per penduduk (ρ = 0,11)",
     narasi:
       "Matriks korelasi ini merangkum semuanya. Yang paling berkaitan dengan harapan lama sekolah adalah jumlah SMA dan SMK " +
@@ -120,7 +120,7 @@ export const SCENES = [
   },
   {
     judul: "Tipologi",
-    durasi: 17,
+    durasi: 19,
     caption: "3 tipe daerah · Mesuji, Way Kanan, Tulang Bawang, Tulang Bawang Barat selalu sekelompok",
     narasi:
       "Di halaman ketiga, lima belas daerah kami kelompokkan dengan K-Means menjadi tiga tipe. Mesuji, Way Kanan, " +
@@ -146,7 +146,7 @@ export const SCENES = [
   },
   {
     judul: "Rekomendasi",
-    durasi: 22,
+    durasi: 28,
     caption: "Rekomendasi berbeda per tipe, lengkap dengan pihak penerima dan insight dasarnya",
     narasi:
       "Setiap tipe mendapat rekomendasi yang berbeda. Untuk tipe Mesuji: dekatkan SMA dan SMK ke permukiman lewat sekolah " +
@@ -161,7 +161,7 @@ export const SCENES = [
   },
   {
     judul: "Tentang Data",
-    durasi: 12,
+    durasi: 13,
     caption: "Sumber BPS, metode, keterbatasan, dan pernyataan penggunaan AI",
     narasi:
       "Semua data berasal dari BPS dan bisa diunduh di halaman Tentang Data, lengkap dengan metode, keterbatasan, " +
@@ -175,7 +175,7 @@ export const SCENES = [
   },
   {
     judul: "Penutup",
-    durasi: 10,
+    durasi: 12,
     caption: "Kemiskinan rendah ≠ pendidikan baik · yang perlu diperhatikan: jarak ke sekolah",
     narasi:
       "Kesimpulannya: kemiskinan rendah tidak otomatis berarti pendidikan baik. Yang perlu diperhatikan adalah " +

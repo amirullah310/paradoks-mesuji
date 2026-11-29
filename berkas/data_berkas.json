@@ -6,11 +6,12 @@
   "subtema": "Pendidikan",
 
   "ketuaTim": "Amirullah",
+  "anggota": ["Amirullah (ketua)", "Imam Nawawi", "Ibra Khalid Londang"],
   "dosenPembimbing": "Erika Fahmi Br. Ginting, M.Kom.",
   "tempat": "Lhokseumawe",
   "tanggal": "30 November 2026",
 
   "linkDashboard": "https://amirullah310.github.io/paradoks-mesuji/",
   "linkRepo": "https://github.com/amirullah310/paradoks-mesuji",
-  "linkVideo": ""
+  "linkVideo": "https://drive.google.com/file/d/1S8G3CQnvI3Wl9rALPnbgM8_SYhYRify_/view?usp=sharing"
 }

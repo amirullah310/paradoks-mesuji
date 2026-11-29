@@ -88,6 +88,7 @@ def to_pdf(body: str, title: str, out: Path) -> None:
 
 
 tim, kampus_file = cfg["tim"], cfg["kampusUntukNamaFile"]
+anggota_txt = e(", ".join(cfg.get("anggota", []))) or isi("anggota", "nama anggota tim", 30)
 
 # ---------------------------------------------------------------- ORISINALITAS (Lampiran 1)
 missing.clear()
@@ -139,9 +140,11 @@ sumber_rows = "".join(
     for s in meta["sumber"]
 )
 dashboard = f"""
+<style>@page {{ size: A4; margin: 2cm 2.5cm 2cm 2.5cm; }}</style>
 <h1>{e(cfg["judulKarya"])}</h1>
 <p class="sub">AI &amp; Coding Dashboard Challenge 2026 · Subtema {e(cfg["subtema"])}<br>
-Tim {e(cfg["tim"])} · {e(cfg["kampus"])}</p>
+Tim {e(cfg["tim"])} · {e(cfg["kampus"])}<br>
+Anggota: {anggota_txt}</p>
 
 <table class="grid">
   <tr><th style="width:30%">Berkas / tautan</th><th>Alamat</th></tr>
@@ -228,7 +231,8 @@ ringkasan = f"""
 <style>{RINGKASAN_CSS}</style>
 <h1>{e(cfg["judulKarya"])}</h1>
 <div class="head">Ringkasan Proyek · AI &amp; Coding Dashboard Challenge 2026 · Subtema {e(cfg["subtema"])}<br>
-Tim {e(cfg["tim"])} (ketua: {isi("ketuaTim", "nama ketua tim", 20)}) · {e(cfg["kampus"])}<br>
+Tim {e(cfg["tim"])} · {e(cfg["kampus"])}<br>
+Anggota: {anggota_txt}<br>
 Dashboard: {tautan}</div>
 
 <h2>1. Permasalahan</h2>

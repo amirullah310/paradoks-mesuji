@@ -20,3 +20,10 @@ berkas/ORISINALITAS_*.pdf
 
 # Catatan crash Git Bash (Windows)
 *.stackdump
+
+# Rekaman suara mentah (data pribadi): tidak dipublikasikan
+record-suara/
+
+# KTM anggota tim (data pribadi): tidak dipublikasikan
+berkas/*ktm*.pdf
+berkas/*KTM*.pdf
